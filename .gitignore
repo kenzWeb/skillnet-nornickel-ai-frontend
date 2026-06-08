@@ -39,3 +39,7 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+task.md
+bittensorforcasper.md
+CLAUDE.md
+AGENTS.md
