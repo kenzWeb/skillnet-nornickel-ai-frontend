@@ -7,7 +7,6 @@ export interface ButtonProps extends React.ButtonHTMLAttributes<HTMLButtonElemen
 }
 
 export const Button = React.forwardRef<HTMLButtonElement, ButtonProps>((props, ref) => {
-  // Component signature stub - layout and JSX implementation deferred
   return null;
 });
 Button.displayName = "Button";

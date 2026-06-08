@@ -1,52 +1,42 @@
-/* SkillNet Premium SaaS Dashboard - Design System Variables */
-
 :root {
-  /* Color Palette - Dark Theme (Default) */
   --bg-primary: #0a1017;
   --bg-surface: #131b24;
   --bg-card: #1a2430;
 
-  --accent-primary: #00d9a3; /* Neural Mint */
+  --accent-primary: #00d9a3;
   --accent-primary-hover: #1cf0ba;
 
-  --accent-secondary: #ff9b54; /* Warm Amber */
+  --accent-secondary: #ff9b54;
   --accent-secondary-hover: #ffb26f;
 
   --text-primary: #f1f5f9;
   --text-secondary: #94a3b8;
 
-  /* Status Colors */
   --color-success: #10b981;
   --color-warning: #f59e0b;
   --color-error: #ef4444;
   --color-info: #3b82f6;
 
-  /* UI Borders & Outlines */
   --border-color: rgba(255, 255, 255, 0.06);
   --border-hover: rgba(255, 255, 255, 0.12);
   --border-active: rgba(0, 217, 163, 0.3);
 
-  /* Shadows & Glows */
   --card-shadow: 0 4px 20px -2px rgba(0, 0, 0, 0.5);
   --card-glow: 0 0 20px 0 rgba(0, 217, 163, 0.03);
   --card-glow-hover: 0 0 25px 2px rgba(0, 217, 163, 0.08);
 
-  /* Typography */
   --font-sans: "Inter", -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
   --font-mono: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace;
 
-  /* Spacing & Layout */
   --radius-sm: 8px;
   --radius-md: 12px;
-  --radius-lg: 16px; /* 16px border radius for cards */
+  --radius-lg: 16px;
 
-  /* Motion System */
   --transition-duration: 300ms;
   --transition-easing: cubic-bezier(0.4, 0, 0.2, 1);
-  --transition-premium: 350ms cubic-bezier(0.16, 1, 0.3, 1); /* Apple-level ease-out */
+  --transition-premium: 350ms cubic-bezier(0.16, 1, 0.3, 1);
 }
 
-/* Light Theme overrides (Optional / Future expansion keeping layout consistent) */
 [data-theme="light"] {
   --bg-primary: #f8fafc;
   --bg-surface: #ffffff;
