@@ -79,8 +79,8 @@ SkillNet's UI/UX mimics high-end developer dashboards (Linear, Stripe, Vercel) o
 1. Clone the repository and navigate to the project directory:
 
    ```bash
-   git clone https://github.com/your-username/skillnet-frontend.git
-   cd skillnet-frontend
+   git clone https://github.com/kenzWeb/skillnet-nornickel-ai-frontend.git
+   cd skillnet-nornickel-ai-frontend
    ```
 
 2. Install dependencies using Bun:
