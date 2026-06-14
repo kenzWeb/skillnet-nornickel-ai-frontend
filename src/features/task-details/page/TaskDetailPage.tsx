@@ -2,7 +2,7 @@
 
 import { use } from "react";
 import Link from "next/link";
-import { ArrowLeft } from "lucide-react";
+import { ArrowLeft, ClipboardList, Coins, Hash } from "lucide-react";
 import { useTaskByIdQuery } from "@/features/tasks/api/queries";
 import { SKILL_LABELS } from "@/entities/agent/types/types";
 import { formatTimeAgo } from "@/shared/utils/format";
@@ -32,9 +32,9 @@ export default function TaskDetailPage({ params }: { params: Promise<{ taskId: s
       <div className={styles.header}>
         <div className={styles.titleRow}><h1 className={styles.title}>{task.prompt.slice(0, 60)}...</h1></div>
         <div className={styles.meta}>
-          <span className={styles.metaItem}>📋 {SKILL_LABELS[task.domain]}</span>
-          <span className={styles.metaItem}>💰 {task.budget} CSPR</span>
-          <span className={styles.metaItem}>🆔 {task.id}</span>
+          <span className={styles.metaItem}><ClipboardList size={13} /> {SKILL_LABELS[task.domain]}</span>
+          <span className={styles.metaItem}><Coins size={13} /> {task.budget} CSPR</span>
+          <span className={styles.metaItem}><Hash size={13} /> {task.id}</span>
         </div>
       </div>
       <StatusTimeline steps={steps} />

@@ -1,8 +1,14 @@
+import { Medal } from "lucide-react";
 import type { LeaderboardEntry } from "@/entities/reputation/types/types";
 import { truncateAddress, stringToColor, getInitials } from "@/shared/utils/format";
 import styles from "./Leaderboard.module.css";
 
-function getRankIcon(r: number) { return r === 1 ? "🥇" : r === 2 ? "🥈" : r === 3 ? "🥉" : String(r); }
+function getRankIcon(r: number) {
+  if (r === 1 || r === 2 || r === 3) {
+    return <Medal size={16} style={{ display: "inline-block", verticalAlign: "middle" }} />;
+  }
+  return String(r);
+}
 function getRankClass(r: number) { return r === 1 ? styles.rankGold : r === 2 ? styles.rankSilver : r === 3 ? styles.rankBronze : ""; }
 
 interface LeaderboardRowProps { entry: LeaderboardEntry }

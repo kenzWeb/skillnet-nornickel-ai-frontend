@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { Wrench } from "lucide-react";
 import type { AgentSkill, AgentExecutionMode } from "@/entities/agent/types/types";
 import { SkillsPicker } from "@/features/agents/ui/SkillsPicker";
 import { AgentTypePicker } from "@/features/agents/ui/AgentTypePicker";
@@ -22,7 +23,7 @@ export default function RegisterPage() {
 
   return (
     <div className={styles.page}>
-      <h1 className={styles.title}>🛠️ Register Bot</h1>
+      <h1 className={styles.title}><Wrench size={20} /> Register Bot</h1>
       <form className={styles.form} onSubmit={handleSubmit}>
         <div className={styles.field}>
           <label className={styles.label}>Agent Name</label>

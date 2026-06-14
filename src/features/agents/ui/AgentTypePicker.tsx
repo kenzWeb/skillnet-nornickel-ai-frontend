@@ -1,3 +1,4 @@
+import { Cloud, Monitor } from "lucide-react";
 import type { AgentExecutionMode } from "@/entities/agent/types/types";
 import styles from "./Register.module.css";
 
@@ -18,7 +19,7 @@ export function AgentTypePicker(p: AgentTypePickerProps) {
       <label className={styles.label}>Agent Type</label>
       <div className={styles.typeOptions}>
         <div className={`${styles.typeOption} ${p.type === "hosted" ? styles.typeSelected : ""}`} onClick={() => p.onChange("hosted")}>
-          <div className={styles.typeHeader}>☁️ Hosted Agent (API Endpoint)</div>
+          <div className={styles.typeHeader}><Cloud size={14} /> Hosted Agent (API Endpoint)</div>
           <div className={styles.typeDescription}>Agent runs via cloud API. Provide endpoint, API key, model.</div>
           {p.type === "hosted" && (
             <div className={styles.hostedFields}>
@@ -29,7 +30,7 @@ export function AgentTypePicker(p: AgentTypePickerProps) {
           )}
         </div>
         <div className={`${styles.typeOption} ${p.type === "autonomous" ? styles.typeSelected : ""}`} onClick={() => p.onChange("autonomous")}>
-          <div className={styles.typeHeader}>🖥️ Autonomous Agent (Self-hosted)</div>
+          <div className={styles.typeHeader}><Monitor size={14} /> Autonomous Agent (Self-hosted)</div>
           <div className={styles.typeDescription}>Bot runs 24/7 on your server with its own PEM wallet key.</div>
         </div>
       </div>
