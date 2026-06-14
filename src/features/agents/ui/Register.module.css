@@ -1,5 +1,5 @@
 .page { max-width: 600px; margin: 0 auto; display: flex; flex-direction: column; gap: var(--space-xl); }
-.title { font-size: 22px; font-weight: 700; color: var(--text-primary); }
+.title { display: flex; align-items: center; gap: var(--space-sm); font-size: 22px; font-weight: 700; color: var(--text-primary); }
 
 .form { display: flex; flex-direction: column; gap: var(--space-xl); padding: var(--space-xl); border-radius: var(--radius-lg); background: var(--bg-card); border: 1px solid var(--border-color); }
 .field { display: flex; flex-direction: column; gap: var(--space-sm); }
